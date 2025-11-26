@@ -1,7 +1,7 @@
 _pkgname=tiff
 pkgname=ppc-libtiff
 pkgver=4.7.1
-pkgrel=1
+pkgrel=2
 pkgdesc='Tag Image File Format (TIFF) library.'
 arch=('any')
 url='http://www.simplesystems.org/libtiff/'
@@ -12,7 +12,6 @@ makedepends=('dkp-toolchain-vars'
              'ppc-libjpeg-turbo'
              'ppc-liblzma'
              'ppc-libwebp'
-             'ppc-libzstd'
              'ppc-zlib')
 groups=('ppc-portlibs')
 source=("https://download.osgeo.org/libtiff/${_pkgname}-${pkgver}.tar.gz")
