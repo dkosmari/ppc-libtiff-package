@@ -7,7 +7,13 @@ arch=('any')
 url='http://www.simplesystems.org/libtiff/'
 license=('BSD', 'LibTIFF')
 options=(!buildflags !strip libtool staticlibs)
-makedepends=('dkp-toolchain-vars' 'ppc-zlib' 'ppc-libzstd')
+makedepends=('dkp-toolchain-vars'
+             'ppc-libdeflate'
+             'ppc-libjpeg-turbo'
+             'ppc-liblzma'
+             'ppc-libwebp'
+             'ppc-libzstd'
+             'ppc-zlib')
 groups=('ppc-portlibs')
 source=("https://download.osgeo.org/libtiff/${_pkgname}-${pkgver}.tar.gz")
 
